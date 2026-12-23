@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-limestone: #f9f8f5;
+  --color-limestone-soft: #efece5;
+  --color-surface: #ffffff;
+  --color-navy: #112233;
+  --color-navy-deep: #0b1824;
+  --color-navy-soft: #1c3248;
+  --color-chalk: #f5f3ee;
+  --color-stone: #e3dfd6;
+  --color-stone-strong: #cfc9bc;
+  --color-bronze: #9a7442;
+  --color-bronze-deep: #7d5c32;
+  --color-bronze-muted: #c7a97c;
+  --color-ink: #121e2a;
+  --color-slate-ink: #4b5865;
+  --color-mono-ink: #57636e;
+  --color-forest: #166534;
+  --color-forest-deep: #14532d;
+
+  --font-serif: var(--font-newsreader), Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
+}
+
+body {
+  background-color: #f9f8f5;
+  color: #121e2a;
+  font-family: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-newsreader), Georgia, serif;
+}
+
+.font-mono-meta {
+  font-family: var(--font-ibm-plex-mono), ui-monospace, monospace;
+}
+
+:focus-visible {
+  outline: 1.5px solid #9a7442;
+  outline-offset: 2px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
